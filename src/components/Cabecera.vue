@@ -1,4 +1,5 @@
 <script setup>
+import CuentaAtras from './CuentaAtras.vue'
 const enlaces = [
   { texto: 'Cartel', href: '#cartel' },
   { texto: 'Programación', href: '#programacion' },
@@ -34,6 +35,7 @@ const enlaces = [
       </h1>
       <p class="mt-6 text-xl font-semibold text-yellow-300 sm:text-2xl">16, 17 y 18 de julio de 2027</p>
       <p class="mt-2 text-purple-100">Recinto Ferial · Valencia</p>
+            <CuentaAtras />
       <a
         href="#entradas"
         class="mt-8 rounded-full bg-yellow-400 px-8 py-3 font-bold text-purple-900 shadow-lg hover:bg-yellow-300 focus:outline-none focus:ring-4 focus:ring-yellow-200"
